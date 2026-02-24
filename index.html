@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pediatra Eduardo Jorge Moffa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+}
+
+/* ===== HEADER ===== */
+
+header{
+position:sticky;
+top:0;
+width:100%;
+background:rgba(255,255,255,0.9);
+backdrop-filter:blur(10px);
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+font-size:22px;
+color:#2563eb;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:#334155;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#2563eb;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+height:95vh;
+background:
+linear-gradient(rgba(37,99,235,0.75),rgba(30,64,175,0.75)),
+url('https://images.unsplash.com/photo-1584982751601-97dcc096659c');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+max-width:800px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+opacity:0.9;
+}
+
+.btn{
+background:white;
+color:#2563eb;
+padding:15px 40px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+transition:0.3s;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* ===== SECTIONS ===== */
+
+.section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+color:#2563eb;
+}
+
+/* ===== AVALIAÇÕES ===== */
+
+.avaliacoes{
+max-width:900px;
+margin:auto;
+}
+
+.avaliacao{
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+margin-bottom:25px;
+transition:0.3s;
+}
+
+.avaliacao:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+.estrelas{
+color:#fbbf24;
+font-size:20px;
+margin-bottom:10px;
+}
+
+/* ===== UNIDADES ===== */
+
+.clinicas{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.clinica{
+background:white;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+overflow:hidden;
+transition:0.3s;
+}
+
+.clinica:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.1);
+}
+
+.clinica iframe{
+width:100%;
+height:300px;
+border:0;
+}
+
+.clinica-info{
+padding:25px;
+}
+
+/* ===== INSTAGRAM ===== */
+
+.instagram{
+background:#f1f5f9;
+text-align:center;
+}
+
+.insta-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-bottom:40px;
+}
+
+.instagram-media{
+max-width:540px !important;
+width:100% !important;
+}
+
+.insta-grid img:hover{
+transform:scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.insta-btn{
+display:inline-block;
+background:#E1306C;
+color:white;
+padding:15px 40px;
+border-radius:50px;
+font-weight:700;
+text-decoration:none;
+transition:0.4s;
+}
+
+.insta-btn:hover{
+transform:translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#1e40af;
+color:white;
+text-align:center;
+padding:40px;
+font-size:14px;
+}
+
+/* ===== WHATSAPP ===== */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+color:white;
+text-decoration:none;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media(max-width:900px){
+
+.clinicas{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Pediatra RQE 31.439 Eduardo Jorge Moffa CRM 87.429</div>
+<nav>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#clinicas">Unidades</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Excelência em Atendimento Médico</h1>
+<p>Cuidado humanizado com estrutura moderna e tecnologia avançada.</p>
+<a href="https://linktr.ee/clinicaseduardomoffa?utm_source=linktree_profile_share&ltsid=5ce8fe59-7a8c-457d-bec8-7578a492f4f6" class="btn">Agendar Consulta</a>
+</section>
+
+<section class="section" id="avaliacoes">
+<h2 class="title">Avaliações dos Pacientes</h2>
+
+<div class="avaliacoes">
+<div class="avaliacao">
+<div class="estrelas">★★★★★</div>
+Excelente profissional!! Eu e minha família somos clientes a muitos anos
+<strong><br>Thamires Carvalho</strong>
+</div>
+
+<div class="avaliacao">
+<div class="estrelas">★★★★★</div>
+Clínica e médico excelente, meus filhos sempre foram bem atendidos...
+<strong><br>Silvia Borges</strong>
+</div>
+
+<div class="avaliacao">
+<div class="estrelas">★★★★★</div>
+Excelente médico, humano, trabalha com amor e empatia. A minha filha passa com ele desde bebezinha. Ele é especialista em bebês de pós UTI Neonatal. Sim! Ainda existem bons médicos que amam a profissão o ser humano em si! O Dr Eduardo é um deles.
+<strong><br>Erica Farias</strong>
+</div>
+</div>
+</section>
+
+<section class="section" id="clinicas">
+<h2 class="title">Nossas Unidades</h2>
+
+<div class="clinicas">
+
+<div class="clinica">
+<iframe src="https://maps.google.com/maps?q=R.%20Copacabana,%20447%20S%C3%A3o%20Bernardo%20do%20Campo&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+<div class="clinica-info">
+<h3>Unidade São Bernardo do Campo</h3>
+<p>R. Copacabana, 447<br>Jardim Hollywood<br>São Bernardo do Campo - SP</p>
+</div>
+</div>
+
+<div class="clinica">
+<iframe src="https://maps.google.com/maps?q=Av.%20Ang%C3%A9lica,%202355%20S%C3%A3o%20Paulo&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+<div class="clinica-info">
+<h3>Unidade Higienópolis</h3>
+<p>Av. Angélica, 2355<br>Conjunto 101<br>São Paulo - SP</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section instagram">
+<h2 class="title">Acompanhe Nosso Instagram</h2>
+
+<div class="insta-grid">
+
+<blockquote class="instagram-media"
+data-instgrm-permalink="https://www.instagram.com/p/DURuSAWkRbm/"
+data-instgrm-version="14"></blockquote>
+
+<blockquote class="instagram-media"
+data-instgrm-permalink="https://www.instagram.com/p/DUUKAt6EQ4W/"
+data-instgrm-version="14"></blockquote>
+
+</div>
+
+<a href="https://www.instagram.com/pediatraeduardomoffa?igsh=Yjc4dTQybmtnMWd4&utm_source=qr" target="_blank" class="insta-btn">
+Seguir no Instagram
+</a>
+
+</section>
+
+<footer>
+© 2026 Clínica Médica - Todos os direitos reservados
+</footer>
+
+<a href="https://wa.me/5511999199950" target="_blank" class="whatsapp">
+💬
+</a>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+
+</body>
+</html>
